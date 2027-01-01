@@ -1,357 +1,357 @@
 {
   "44009": {
-    "observedAt": "4027-01-01T11:40:00.000Z",
-    "windSpeedMph": 8.94776,
+    "observedAt": "4027-01-01T19:20:00.000Z",
+    "windSpeedMph": 6.71082,
     "gustMph": 11.184700000000001,
     "waveHeightFt": null,
     "wavePeriodSec": null,
     "airTempF": null
   },
   "44042": {
-    "observedAt": "4027-01-01T11:48:00.000Z",
+    "observedAt": "4027-01-01T19:36:00.000Z",
+    "windSpeedMph": 4.47388,
+    "gustMph": 6.71082,
+    "waveHeightFt": null,
+    "wavePeriodSec": null,
+    "airTempF": 49.1
+  },
+  "44058": {
+    "observedAt": "4027-01-01T19:36:00.000Z",
+    "windSpeedMph": 4.47388,
+    "gustMph": 6.71082,
+    "waveHeightFt": 0.32808400000000004,
+    "wavePeriodSec": null,
+    "airTempF": 51.26
+  },
+  "44062": {
+    "observedAt": "4027-01-01T19:30:00.000Z",
     "windSpeedMph": 6.71082,
     "gustMph": 8.94776,
     "waveHeightFt": null,
     "wavePeriodSec": null,
-    "airTempF": 38.3
-  },
-  "44058": {
-    "observedAt": "4027-01-01T11:36:00.000Z",
-    "windSpeedMph": 8.94776,
-    "gustMph": 13.42164,
-    "waveHeightFt": 0.6561680000000001,
-    "wavePeriodSec": null,
-    "airTempF": 38.839999999999996
-  },
-  "44062": {
-    "observedAt": "4027-01-01T11:36:00.000Z",
-    "windSpeedMph": 11.184700000000001,
-    "gustMph": 13.42164,
-    "waveHeightFt": 0,
-    "wavePeriodSec": null,
-    "airTempF": 36.5
+    "airTempF": 42.980000000000004
   },
   "44063": {
-    "observedAt": "4027-01-01T11:36:00.000Z",
-    "windSpeedMph": 4.47388,
-    "gustMph": 4.47388,
-    "waveHeightFt": 0,
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": 11.184700000000001,
+    "gustMph": 13.42164,
+    "waveHeightFt": null,
     "wavePeriodSec": null,
-    "airTempF": 31.82
+    "airTempF": 42.44
   },
   "44072": {
-    "observedAt": "4027-01-01T11:36:00.000Z",
-    "windSpeedMph": 11.184700000000001,
-    "gustMph": 15.65858,
-    "waveHeightFt": 0.6561680000000001,
+    "observedAt": "4027-01-01T19:36:00.000Z",
+    "windSpeedMph": 0,
+    "gustMph": 2.23694,
+    "waveHeightFt": 0.32808400000000004,
     "wavePeriodSec": null,
-    "airTempF": 38.48
+    "airTempF": 46.22
   },
   "44080": {
-    "observedAt": "4027-01-01T11:36:00.000Z",
-    "windSpeedMph": 2.23694,
-    "gustMph": 2.23694,
-    "waveHeightFt": 0,
+    "observedAt": "4027-01-01T19:24:00.000Z",
+    "windSpeedMph": 11.184700000000001,
+    "gustMph": 13.42164,
+    "waveHeightFt": 0.32808400000000004,
     "wavePeriodSec": null,
-    "airTempF": 32.9
+    "airTempF": 41.54
   },
   "44084": {
-    "observedAt": "4027-01-01T11:56:00.000Z",
+    "observedAt": "4027-01-01T19:56:00.000Z",
     "windSpeedMph": null,
     "gustMph": null,
-    "waveHeightFt": 1.9685039999999998,
-    "wavePeriodSec": 14,
-    "airTempF": null
-  },
-  "44087": {
-    "observedAt": "4027-01-01T11:56:00.000Z",
-    "windSpeedMph": null,
-    "gustMph": null,
-    "waveHeightFt": 0.9842519999999999,
-    "wavePeriodSec": 13,
-    "airTempF": null
-  },
-  "44088": {
-    "observedAt": "4027-01-01T11:26:00.000Z",
-    "windSpeedMph": null,
-    "gustMph": null,
-    "waveHeightFt": 3.6089240000000005,
-    "wavePeriodSec": 14,
-    "airTempF": 50.18
-  },
-  "44091": {
-    "observedAt": "4027-01-01T11:30:00.000Z",
-    "windSpeedMph": null,
-    "gustMph": null,
-    "waveHeightFt": 2.952756,
-    "wavePeriodSec": 14,
-    "airTempF": 44.42
-  },
-  "44099": {
-    "observedAt": "4027-01-01T11:26:00.000Z",
-    "windSpeedMph": null,
-    "gustMph": null,
-    "waveHeightFt": 2.6246720000000003,
+    "waveHeightFt": 2.296588,
     "wavePeriodSec": 12,
     "airTempF": null
   },
+  "44087": {
+    "observedAt": "4027-01-01T19:26:00.000Z",
+    "windSpeedMph": null,
+    "gustMph": null,
+    "waveHeightFt": 0.6561680000000001,
+    "wavePeriodSec": null,
+    "airTempF": null
+  },
+  "44088": {
+    "observedAt": "4027-01-01T19:26:00.000Z",
+    "windSpeedMph": null,
+    "gustMph": null,
+    "waveHeightFt": 3.9370079999999996,
+    "wavePeriodSec": 13,
+    "airTempF": 52.16
+  },
+  "44091": {
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": null,
+    "gustMph": null,
+    "waveHeightFt": 3.28084,
+    "wavePeriodSec": 13,
+    "airTempF": 45.68
+  },
+  "44099": {
+    "observedAt": "4027-01-01T19:26:00.000Z",
+    "windSpeedMph": null,
+    "gustMph": null,
+    "waveHeightFt": 2.952756,
+    "wavePeriodSec": 13,
+    "airTempF": null
+  },
   "sdhn4": {
-    "observedAt": "4027-01-01T11:30:00.000Z",
-    "windSpeedMph": 4.697574,
-    "gustMph": 6.934514000000001,
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": 5.816044000000001,
+    "gustMph": 8.052984,
     "waveHeightFt": null,
     "wavePeriodSec": null,
-    "airTempF": 37.22
+    "airTempF": 41.54
   },
   "acyn4": {
-    "observedAt": "4027-01-01T11:30:00.000Z",
+    "observedAt": "4027-01-01T19:30:00.000Z",
     "windSpeedMph": null,
     "gustMph": null,
     "waveHeightFt": null,
     "wavePeriodSec": null,
-    "airTempF": 35.6
+    "airTempF": 48.2
   },
   "cman4": {
-    "observedAt": "4027-01-01T11:30:00.000Z",
-    "windSpeedMph": 2.23694,
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": 1.11847,
+    "gustMph": 5.816044000000001,
+    "waveHeightFt": null,
+    "wavePeriodSec": null,
+    "airTempF": 47.3
+  },
+  "sjsn4": {
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": 0,
+    "gustMph": 1.11847,
+    "waveHeightFt": null,
+    "wavePeriodSec": null,
+    "airTempF": 45.5
+  },
+  "brnd1": {
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": 4.697574,
+    "gustMph": 5.816044000000001,
+    "waveHeightFt": null,
+    "wavePeriodSec": null,
+    "airTempF": 43.16
+  },
+  "lwsd1": {
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": 5.816044000000001,
+    "gustMph": 6.934514000000001,
+    "waveHeightFt": null,
+    "wavePeriodSec": null,
+    "airTempF": 44.96
+  },
+  "deld1": {
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": 5.816044000000001,
+    "gustMph": 6.934514000000001,
+    "waveHeightFt": null,
+    "wavePeriodSec": null,
+    "airTempF": 43.879999999999995
+  },
+  "ocim2": {
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": 3.35541,
     "gustMph": 4.697574,
     "waveHeightFt": null,
     "wavePeriodSec": null,
-    "airTempF": 33.26
+    "airTempF": 47.120000000000005
   },
-  "sjsn4": {
-    "observedAt": "4027-01-01T11:30:00.000Z",
+  "tplm2": {
+    "observedAt": "4027-01-01T20:00:00.000Z",
     "windSpeedMph": 9.171454,
     "gustMph": 10.289924,
     "waveHeightFt": null,
     "wavePeriodSec": null,
-    "airTempF": 37.04
-  },
-  "brnd1": {
-    "observedAt": "4027-01-01T11:30:00.000Z",
-    "windSpeedMph": 9.171454,
-    "gustMph": 11.408394,
-    "waveHeightFt": null,
-    "wavePeriodSec": null,
-    "airTempF": 38.839999999999996
-  },
-  "lwsd1": {
-    "observedAt": "4027-01-01T11:30:00.000Z",
-    "windSpeedMph": 5.816044000000001,
-    "gustMph": 5.816044000000001,
-    "waveHeightFt": null,
-    "wavePeriodSec": null,
-    "airTempF": 34.52
-  },
-  "deld1": {
-    "observedAt": "4027-01-01T11:30:00.000Z",
-    "windSpeedMph": 4.697574,
-    "gustMph": 4.697574,
-    "waveHeightFt": null,
-    "wavePeriodSec": null,
-    "airTempF": 32.18
-  },
-  "ocim2": {
-    "observedAt": "4027-01-01T11:30:00.000Z",
-    "windSpeedMph": 5.816044000000001,
-    "gustMph": 6.934514000000001,
-    "waveHeightFt": null,
-    "wavePeriodSec": null,
-    "airTempF": 35.78
-  },
-  "tplm2": {
-    "observedAt": "4027-01-01T11:00:00.000Z",
-    "windSpeedMph": 3.35541,
-    "gustMph": 4.697574,
-    "waveHeightFt": null,
-    "wavePeriodSec": null,
-    "airTempF": 36.14
+    "airTempF": 44.239999999999995
   },
   "tcbm2": {
-    "observedAt": "4027-01-01T11:30:00.000Z",
-    "windSpeedMph": 0,
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": 1.11847,
     "gustMph": 2.23694,
     "waveHeightFt": null,
     "wavePeriodSec": null,
-    "airTempF": 29.66
+    "airTempF": 46.04
   },
   "covm2": {
-    "observedAt": "4027-01-01T11:30:00.000Z",
-    "windSpeedMph": 6.934514000000001,
-    "gustMph": 9.171454,
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": 9.171454,
+    "gustMph": 10.289924,
     "waveHeightFt": null,
     "wavePeriodSec": null,
-    "airTempF": 37.58
+    "airTempF": 42.620000000000005
   },
   "slim2": {
-    "observedAt": "4027-01-01T11:48:00.000Z",
-    "windSpeedMph": 3.35541,
-    "gustMph": 4.697574,
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": 6.934514000000001,
+    "gustMph": 6.934514000000001,
     "waveHeightFt": null,
     "wavePeriodSec": null,
-    "airTempF": 33.44
+    "airTempF": 44.42
   },
   "pptm2": {
-    "observedAt": "4027-01-01T11:48:00.000Z",
-    "windSpeedMph": 8.052984,
-    "gustMph": 9.171454,
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": 4.697574,
+    "gustMph": 5.816044000000001,
     "waveHeightFt": null,
     "wavePeriodSec": null,
     "airTempF": null
   },
   "camm2": {
-    "observedAt": "4027-01-01T11:30:00.000Z",
-    "windSpeedMph": 1.11847,
-    "gustMph": 2.23694,
-    "waveHeightFt": null,
-    "wavePeriodSec": null,
-    "airTempF": 33.98
-  },
-  "bism2": {
-    "observedAt": "4027-01-01T11:30:00.000Z",
+    "observedAt": "4027-01-01T19:30:00.000Z",
     "windSpeedMph": 3.35541,
     "gustMph": 4.697574,
     "waveHeightFt": null,
     "wavePeriodSec": null,
-    "airTempF": 36.86
+    "airTempF": 46.04
   },
-  "fskm2": {
-    "observedAt": "4027-01-01T11:30:00.000Z",
-    "windSpeedMph": 3.35541,
-    "gustMph": 3.35541,
+  "bism2": {
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": 5.816044000000001,
+    "gustMph": 5.816044000000001,
     "waveHeightFt": null,
     "wavePeriodSec": null,
-    "airTempF": 34.7
+    "airTempF": 44.06
+  },
+  "fskm2": {
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": 8.052984,
+    "gustMph": 9.171454,
+    "waveHeightFt": null,
+    "wavePeriodSec": null,
+    "airTempF": 42.260000000000005
   },
   "bcfm2": {
-    "observedAt": "4027-01-01T11:30:00.000Z",
-    "windSpeedMph": 2.23694,
-    "gustMph": 3.35541,
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": 9.171454,
+    "gustMph": 10.289924,
     "waveHeightFt": null,
     "wavePeriodSec": null,
     "airTempF": null
   },
   "cxlm2": {
-    "observedAt": "4027-01-01T11:30:00.000Z",
-    "windSpeedMph": 1.11847,
-    "gustMph": 2.23694,
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": 2.23694,
+    "gustMph": 3.35541,
     "waveHeightFt": null,
     "wavePeriodSec": null,
     "airTempF": null
   },
   "ncdv2": {
-    "observedAt": "4027-01-01T11:30:00.000Z",
+    "observedAt": "4027-01-01T19:30:00.000Z",
     "windSpeedMph": null,
     "gustMph": null,
     "waveHeightFt": null,
     "wavePeriodSec": null,
-    "airTempF": 28.04
+    "airTempF": 46.04
   },
   "wasd2": {
-    "observedAt": "4027-01-01T11:48:00.000Z",
-    "windSpeedMph": 0,
-    "gustMph": 2.23694,
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": 5.816044000000001,
+    "gustMph": 8.052984,
     "waveHeightFt": null,
     "wavePeriodSec": null,
-    "airTempF": 32.36
+    "airTempF": 47.3
   },
   "lwtv2": {
-    "observedAt": "4027-01-01T11:30:00.000Z",
-    "windSpeedMph": 2.23694,
-    "gustMph": 3.35541,
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": 5.816044000000001,
+    "gustMph": 8.052984,
     "waveHeightFt": null,
     "wavePeriodSec": null,
-    "airTempF": 33.98
+    "airTempF": 44.96
   },
   "rplv2": {
-    "observedAt": "4027-01-01T11:30:00.000Z",
-    "windSpeedMph": 8.052984,
-    "gustMph": 8.052984,
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": 2.23694,
+    "gustMph": 3.35541,
     "waveHeightFt": null,
     "wavePeriodSec": null,
     "airTempF": null
   },
   "chbv2": {
-    "observedAt": "4027-01-01T11:30:00.000Z",
-    "windSpeedMph": 5.816044000000001,
-    "gustMph": 8.052984,
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": 2.23694,
+    "gustMph": 3.35541,
     "waveHeightFt": null,
     "wavePeriodSec": null,
-    "airTempF": 43.879999999999995
+    "airTempF": 46.76
   },
   "cryv2": {
-    "observedAt": "4027-01-01T11:48:00.000Z",
-    "windSpeedMph": 2.23694,
-    "gustMph": 4.697574,
-    "waveHeightFt": null,
-    "wavePeriodSec": null,
-    "airTempF": 38.12
-  },
-  "swpv2": {
-    "observedAt": "4027-01-01T11:30:00.000Z",
-    "windSpeedMph": null,
-    "gustMph": null,
-    "waveHeightFt": null,
-    "wavePeriodSec": null,
-    "airTempF": 40.1
-  },
-  "mnpv2": {
-    "observedAt": "4027-01-01T11:30:00.000Z",
-    "windSpeedMph": 1.11847,
-    "gustMph": 2.23694,
-    "waveHeightFt": null,
-    "wavePeriodSec": null,
-    "airTempF": 32.72
-  },
-  "yktv2": {
-    "observedAt": "4027-01-01T11:48:00.000Z",
+    "observedAt": "4027-01-01T19:30:00.000Z",
     "windSpeedMph": 4.697574,
     "gustMph": 4.697574,
     "waveHeightFt": null,
     "wavePeriodSec": null,
-    "airTempF": 35.78
+    "airTempF": 47.66
+  },
+  "swpv2": {
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": null,
+    "gustMph": null,
+    "waveHeightFt": null,
+    "wavePeriodSec": null,
+    "airTempF": 48.74
+  },
+  "mnpv2": {
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": 3.35541,
+    "gustMph": 6.934514000000001,
+    "waveHeightFt": null,
+    "wavePeriodSec": null,
+    "airTempF": 50.72
+  },
+  "yktv2": {
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": 2.23694,
+    "gustMph": 2.23694,
+    "waveHeightFt": null,
+    "wavePeriodSec": null,
+    "airTempF": 48.02
   },
   "kptv2": {
-    "observedAt": "4027-01-01T11:30:00.000Z",
-    "windSpeedMph": 3.35541,
-    "gustMph": 5.816044000000001,
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": 5.816044000000001,
+    "gustMph": 6.934514000000001,
     "waveHeightFt": null,
     "wavePeriodSec": null,
-    "airTempF": 37.76
+    "airTempF": 46.58
   },
   "domv2": {
-    "observedAt": "4027-01-01T11:48:00.000Z",
-    "windSpeedMph": 8.052984,
-    "gustMph": 10.289924,
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": 1.11847,
+    "gustMph": 2.23694,
     "waveHeightFt": null,
     "wavePeriodSec": null,
-    "airTempF": 40.1
+    "airTempF": 47.84
   },
   "wdsv2": {
-    "observedAt": "4027-01-01T11:30:00.000Z",
+    "observedAt": "4027-01-01T19:30:00.000Z",
     "windSpeedMph": 8.052984,
     "gustMph": 9.171454,
     "waveHeightFt": null,
     "wavePeriodSec": null,
-    "airTempF": 38.3
+    "airTempF": 47.120000000000005
   },
   "yrsv2": {
-    "observedAt": "4027-01-01T11:30:00.000Z",
-    "windSpeedMph": 2.23694,
+    "observedAt": "4027-01-01T19:30:00.000Z",
+    "windSpeedMph": 1.11847,
     "gustMph": null,
     "waveHeightFt": null,
     "wavePeriodSec": null,
-    "airTempF": 24.8
+    "airTempF": 49.1
   },
   "wahv2": {
-    "observedAt": "4027-01-01T11:30:00.000Z",
+    "observedAt": "4027-01-01T19:30:00.000Z",
     "windSpeedMph": 1.11847,
-    "gustMph": 3.35541,
+    "gustMph": 5.816044000000001,
     "waveHeightFt": null,
     "wavePeriodSec": null,
-    "airTempF": 31.46
+    "airTempF": 49.82
   },
   "_meta": {
-    "generatedAt": "2027-01-01T12:16:26.640Z"
+    "generatedAt": "2027-01-01T20:16:50.830Z"
   }
 }
